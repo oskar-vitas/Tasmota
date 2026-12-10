@@ -17,6 +17,7 @@ concurrency:
 jobs:
   safeboot-images:
     runs-on: ubuntu-latest
+    if: github.repository == 'oskar-vitas/Tasmota'
     continue-on-error: true
     strategy:
       matrix:
